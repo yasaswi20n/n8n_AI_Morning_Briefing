@@ -1,0 +1,29 @@
+# Credentials — never commit these
+.env
+*.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Node (if any tooling is added later)
+node_modules/
+
+# Playwright MCP runtime cache
+.playwright-mcp/
+
+# Claude Code context file (local-only)
+CLAUDE.md
